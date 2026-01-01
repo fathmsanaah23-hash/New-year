@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FOR YOU 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+  background: linear-gradient(135deg, #ffb6c1, #ffd1dc);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #DB0B5B;
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 20px;
+  color: #DB0B5B;
+}
+
+p {
+  font-size: 16px;
+}
+
+
+/* CENTER */
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* OPENING */
+#opening {
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+#opening h1 {
+  font-size: 26px;
+}
+
+#opening p {
+  font-size: 18px;
+}
+
+/* BUTTONS */
+button {
+  background: #DB0B5B;
+}
+button {
+  color: white;
+}
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* CARD */
+#card {
+  display: none;
+}
+
+.container {
+  background: pink;
+  max-width: 600px;
+  width: 90%;
+  border-radius: 30px;
+  padding: 25px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+  animation: popIn 0.8s ease;
+}
+
+/* KITTEN STICKERS */
+.kitten {
+  position: absolute;
+  width: 80px;
+  z-index: 5;
+}
+
+.kitten.tl { top: -30px; left: -30px; }
+.kitten.tr { top: -30px; right: -30px; }
+.kitten.bl { bottom: -30px; left: -30px; }
+
+.kitten.wiggle {
+  animation: wiggle 2s infinite ease-in-out;
+}
+
+@keyframes wiggle {
+  0% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+  100% { transform: rotate(-5deg); }
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+.gallery img {
+  width: 100%;
+  height: 110px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* BMW */
+#bmw {
+  display: none;
+  margin-top: 20px;
+  animation: fadeIn 1s ease;
+}
+#bmw img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 20px;
+}
+
+/* HEARTS */
+.heart {
+  position: fixed;
+  bottom: -30px;
+  font-size: 32px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.8;
+}
+
+/* ANIMATIONS */
+@keyframes floatUp {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-120vh); opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING SCREEN -->
+<div id="opening" class="center">
+  <div>
+    <img src="kitten1.jpg" class="kitten wiggle" style="position:relative; width:120px;">
+    <h1>I have a surprise for YOU 👉🏽</h1>
+    <p>Please open it 💝</p>
+    <button onclick="openCard()">Open Surprise 🎁</button>
+  </div>
+</div>
+
+<!-- MAIN CARD -->
+<div id="card" class="center">
+  <div class="container">
+
+    <!-- KITTEN STICKERS -->
+    <img src="kitten2.jpg" class="kitten tl wiggle">
+    <img src="kitten3.jpg" class="kitten tr wiggle">
+    <img src="kitten1.jpg" class="kitten bl wiggle">
+
+    <h1>Happy New Year, My LOVE 🥹❤️</h1>
+    <p>I made this just for YOU😌🫶🏼.</p>
+
+    <h3>here’s Why I LOVE You👇🏼🫠</h3>
+    <p>
+      • Your SMILE😌<br>
+      • Your care🎀💗<br>
+      • Your EYES😻👁️<br>
+      • EVERYTHING YOU DO😚<br>
+      • anddd everything and everything 🫶🏼<br>
+      • Everything about you🥹
+    </p>
+
+    <h3>and here are our little MEMORIES 😚📸</h3>
+    <div class="gallery">
+      <img src="photo1.jpg">
+      <img src="photo2.jpg">
+      <img src="photo3.jpg">
+      <img src="photo4.jpg">
+      <img src="photo5.jpg">
+      <img src="photo6.jpg">
+      <img src="photo7.jpg">
+      <img src="photo8.jpg">
+      <img src="photo9.jpg">
+    </div>
+
+    <button onclick="showBMW()">here’s a Special Dream Surprise of YOU😌🎀</button>
+
+    <!-- BMW SURPRISE -->
+    <div id="bmw">
+      <h3>One day… this will be yours 😌👍🏽</h3>
+      <img src="bmw.jpg">
+      <p>
+        BMW M5 dreams 🖤<br>
+        And I’ll be right there with you.
+      </p>
+    </div>
+
+    <p style="margin-top:20px;"><strong>ME 😚💕</strong></p>
+  </div>
+</div>
+
+<!-- KGF AUDIO -->
+<audio id="kgf">
+  <source src="kgf.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function openCard() {
+  document.getElementById("opening").style.display = "none";
+  document.getElementById("card").style.display = "flex";
+}
+
+function showBMW() {
+  document.getElementById("bmw").style.display = "block";
+  document.getElementById("kgf").play();
+}
+
+/* Floating hearts */
+function heart() {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerText = "💗";
+  h.style.left = Math.random() * 100 + "vw";
+  h.style.animationDuration = (4 + Math.random() * 3) + "s";
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 7000);
+}
+setInterval(heart, 500);
+</script>
+
+</body>
+</html>
+
